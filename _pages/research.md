@@ -9,7 +9,11 @@ author_profile: true
 
 Tripp, Alexander. 2025. "Benchmarking AI and Human Text Classifications in the Context of Newspaper Frames: A Multi-Label LLM Classification Approach." Research & Politics 12:2. [https://doi.org/10.1177/20531680251332353](https://doi.org/10.1177/20531680251332353) 
 
+Tripp, Alexander, and Cindy D. Kam. "Distinction Without a Difference: American Public Opinion on Immigrants and Refugees." R&R at Political Behavior. 
+
 Barnes, Jennifer, Emily Ritter, Sharece Thrower, Alexander Tripp, and Elizabeth Zechmeister. 2025. "Pipeline Diversity via Career Diversity: Lessons from a Research Experience for Undergraduates (REU) Program." PS: Political Science & Politics: 1-6. [https://doi.org/10.1017/S1049096525101170](https://doi.org/10.1017/S1049096525101170)
+
+Boidi, Maria Fernanda, Noam Lupu, J. Daniel Montalvo, and Robert Vidigal. Using Mixed Methods to Better Sample Migrant Populations: Surveying the Venezuelan Diaspora in Colombia and Peru." Survey Practice (forthcoming)
 
 ### Working Papers: 
 "Conditioned Contact: The Differential Impacts of Increasing Immigration on Local Public Opinion." Read the working paper [here](https://dx.doi.org/10.2139/ssrn.5740803). 
@@ -19,8 +23,6 @@ Barnes, Jennifer, Emily Ritter, Sharece Thrower, Alexander Tripp, and Elizabeth 
 "The Competing Roles of Media and Interpersonal Structures of Information on Immigration Attitudes." Read the working paper [here](https://dx.doi.org/10.2139/ssrn.5740802). 
 
 "Social Drivers of Attitudes toward Refugees" with Jennifer Larson and Janet Lewis
-
-"Distinction Without a Difference: American Public Opinion on Immigrants and Refugees" with Cindy Kam
 
 ### Reports:
 
