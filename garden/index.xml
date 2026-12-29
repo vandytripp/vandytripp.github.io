@@ -1,14 +1,50 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
     <channel>
-      <title>Quartz 4</title>
+      <title>Side Tripps</title>
       <link>https://alectripp.com/garden</link>
-      <description>Last 10 notes on Quartz 4</description>
+      <description>Last 10 notes on Side Tripps</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Side Tripps</title>
+    <link>https://alectripp.com/garden/</link>
+    <guid>https://alectripp.com/garden/</guid>
+    <description><![CDATA[ Alec's digital garden of recipes, tutorials, and thoughts on games, albums, and other works. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 21:09:43 GMT</pubDate>
+  </item><item>
+    <title>Alfredo Sauce</title>
+    <link>https://alectripp.com/garden/Recipes/Sauces/Alfredo-Sauce</link>
+    <guid>https://alectripp.com/garden/Recipes/Sauces/Alfredo-Sauce</guid>
+    <description><![CDATA[ A rich alfredo sauce with garlic, cream cheese, and Parmesan. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 20:55:20 GMT</pubDate>
+  </item><item>
+    <title>Dad&#039;s Salmon Patties</title>
+    <link>https://alectripp.com/garden/Recipes/Meat-and-Seafoods/Dad's-Salmon-Patties</link>
+    <guid>https://alectripp.com/garden/Recipes/Meat-and-Seafoods/Dad's-Salmon-Patties</guid>
+    <description><![CDATA[ Pan-fried salmon patties made with canned salmon, served with a sriracha mayo. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 20:54:46 GMT</pubDate>
+  </item><item>
+    <title>Hamburger &amp; Gravy</title>
+    <link>https://alectripp.com/garden/Recipes/Meat-and-Seafoods/Hamburger--and--Gravy</link>
+    <guid>https://alectripp.com/garden/Recipes/Meat-and-Seafoods/Hamburger--and--Gravy</guid>
+    <description><![CDATA[ Creamy ground beef gravy made in one pan with evaporated milk. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 20:54:29 GMT</pubDate>
+  </item><item>
+    <title>Vodka Sauce</title>
+    <link>https://alectripp.com/garden/Recipes/Sauces/Vodka-Sauce</link>
+    <guid>https://alectripp.com/garden/Recipes/Sauces/Vodka-Sauce</guid>
+    <description><![CDATA[ Oven-roasted vodka sauce, blended smooth and finished with cream, fresh oregano, and parmesan. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 20:43:10 GMT</pubDate>
+  </item><item>
+    <title>Caramel Pie</title>
+    <link>https://alectripp.com/garden/Recipes/Desserts/Caramel-Pie</link>
+    <guid>https://alectripp.com/garden/Recipes/Desserts/Caramel-Pie</guid>
+    <description><![CDATA[ A frozen caramel pie made from sweetened condensed milk, a graham cracker crust, and Cool Whip. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 20:43:10 GMT</pubDate>
+  </item><item>
     <title>Yams</title>
-    <link>https://alectripp.com/garden/Recipes/Veggies/Yams</link>
-    <guid>https://alectripp.com/garden/Recipes/Veggies/Yams</guid>
+    <link>https://alectripp.com/garden/Recipes/Veggies/Sweet-Canned-Yams</link>
+    <guid>https://alectripp.com/garden/Recipes/Veggies/Sweet-Canned-Yams</guid>
     <description><![CDATA[ Candied yams baked in a buttery cinnamon brown sugar syrup. ]]></description>
     <pubDate>Tue, 29 Dec 2026 20:19:05 GMT</pubDate>
   </item><item>
@@ -28,42 +64,6 @@
     <link>https://alectripp.com/garden/Recipes/Veggies/Roasted-Eggplant</link>
     <guid>https://alectripp.com/garden/Recipes/Veggies/Roasted-Eggplant</guid>
     <description><![CDATA[ Simple roasted eggplant cubes with thyme. ]]></description>
-    <pubDate>Tue, 29 Dec 2026 20:19:05 GMT</pubDate>
-  </item><item>
-    <title>Collard Greens</title>
-    <link>https://alectripp.com/garden/Recipes/Veggies/Collard-Greens</link>
-    <guid>https://alectripp.com/garden/Recipes/Veggies/Collard-Greens</guid>
-    <description><![CDATA[ Smoky, spicy collard greens made in the Instant Pot in minutes. ]]></description>
-    <pubDate>Tue, 29 Dec 2026 20:19:05 GMT</pubDate>
-  </item><item>
-    <title>Black Beans</title>
-    <link>https://alectripp.com/garden/Recipes/Veggies/Black-Beans</link>
-    <guid>https://alectripp.com/garden/Recipes/Veggies/Black-Beans</guid>
-    <description><![CDATA[ Creamy stovetop black beans simmered from dried with garlic, onion, and orange. ]]></description>
-    <pubDate>Tue, 29 Dec 2026 20:19:05 GMT</pubDate>
-  </item><item>
-    <title>Acorn Squash</title>
-    <link>https://alectripp.com/garden/Recipes/Veggies/Acorn-Squash</link>
-    <guid>https://alectripp.com/garden/Recipes/Veggies/Acorn-Squash</guid>
-    <description><![CDATA[ Acorn squash halves softened in the microwave, then roasted with brown sugar and butter. ]]></description>
-    <pubDate>Tue, 29 Dec 2026 20:19:05 GMT</pubDate>
-  </item><item>
-    <title>White Chicken Chili</title>
-    <link>https://alectripp.com/garden/Recipes/Soups/White-Chicken-Chili</link>
-    <guid>https://alectripp.com/garden/Recipes/Soups/White-Chicken-Chili</guid>
-    <description><![CDATA[ Creamy white chicken chili with cannellini beans, corn, and lime. ]]></description>
-    <pubDate>Tue, 29 Dec 2026 20:19:05 GMT</pubDate>
-  </item><item>
-    <title>Lentil Soup</title>
-    <link>https://alectripp.com/garden/Recipes/Soups/Lentil-Soup</link>
-    <guid>https://alectripp.com/garden/Recipes/Soups/Lentil-Soup</guid>
-    <description><![CDATA[ Hearty spiced lentil soup, partly pureed and finished with lemon juice. ]]></description>
-    <pubDate>Tue, 29 Dec 2026 20:19:05 GMT</pubDate>
-  </item><item>
-    <title>Chili</title>
-    <link>https://alectripp.com/garden/Recipes/Soups/Chili</link>
-    <guid>https://alectripp.com/garden/Recipes/Soups/Chili</guid>
-    <description><![CDATA[ Three-bean chili with ground beef or turkey, served with peanut butter sandwiches. ]]></description>
     <pubDate>Tue, 29 Dec 2026 20:19:05 GMT</pubDate>
   </item>
     </channel>
